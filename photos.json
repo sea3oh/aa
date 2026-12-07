@@ -1,0 +1,52 @@
+[
+    {
+        "file":  "loader-amkodor-342b-snow.jpg",
+        "subject":  "Фронтальный погрузчик Amkodor 342B на зимней городской улице",
+        "alt":  "Оранжевый фронтальный погрузчик Amkodor 342B едет по заснеженной городской улице среди машин",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Amkodor_342B_loader,_Feb_2026_01.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "loader-amkodor-332b-snow.jpg",
+        "subject":  "Фронтальный погрузчик Amkodor 332B на площади",
+        "alt":  "Оранжевый фронтальный погрузчик Amkodor 332B с ковшом стоит на заснеженной городской площади",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Klimentovsky_Lane,_Amkodor_332B_loader,_Mar_2026_01.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "loader-amkodor-332b-bucket.jpg",
+        "subject":  "Погрузчик Amkodor 332B убирает снег",
+        "alt":  "Фронтальный погрузчик Amkodor 332B с ковшом и оператором в кабине убирает снег у городского памятника",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Klimentovsky_Lane,_Amkodor_332B_loader,_Mar_2026_03.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "loader-amkodor-equipment.jpg",
+        "subject":  "Фронтальный погрузчик Amkodor-Брянск",
+        "alt":  "Оранжевый фронтальный погрузчик Amkodor-Брянск с ковшом едет по городской улице в летний день",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Stroginskoye_Highway,_Amkodor_loader_July_2025_02.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "snow-removal-street-equipment.jpg",
+        "subject":  "Уборка снега на городской площади",
+        "alt":  "Коммунальная машина Bucher с пескоразбрасывателем и оранжевый погрузчик Amkodor убирают снег на городской площади",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Paveletskaya_Square,_hauling_show,_Jan_2026_01.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    }
+]
